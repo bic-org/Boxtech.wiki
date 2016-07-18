@@ -1,6 +1,6 @@
 # AUTHENTICATION
 
-To authenticate, call the /oauth/token passing \<clientid\>, \<username\>, \<password\>. This will return an <accessToken\> valid for 1h. You may then use this \<accessToken\> in your API calls.
+To authenticate, call the /oauth/token passing **clientid**, **username**, **password**. This will return an **accessToken** valid for 1h. You may then use this **accessToken** in your API calls.
 
 
 ### OPERATION = GET
@@ -13,18 +13,18 @@ To authenticate, call the /oauth/token passing \<clientid\>, \<username\>, \<pas
 Content-Type = application/x-www-form-urlencoded
 Authorization = Basic <clientid>
 ```
-Note : there is a blank space between "Basic" and the \<clientid\>
+Note : there is a blank space between "Basic" and the **clientid**
 
 ### **Clientid**
 
 You will use the following value for **clientid** in your tests and in your app :
-- for production and sandbox, *clientid* = YmljYXBwOmJpY3NlY3JldGFwcA==
+- for production and sandbox, **clientid** = YmljYXBwOmJpY3NlY3JldGFwcA==
 
 ### BODY =
 ```
 grant_type = password
-username = <username>
-password = <password>
+username = **your_username**
+password = **your_password**
 ```
 
 ### RESPONSE = JSON
