@@ -15,9 +15,11 @@ Authorization = Basic <clientid>
 ```
 Note : there is a blank space between "Basic" and the \<clientid\>
 
-### ClientId
-- In the sandbox environment, \<clientid\> = xxx
-- In the production environment, \<clientid\> = yyy
+### **Clientid**
+
+You can use the TCD REST API in Production, on real data, or in a Sandbox, on test data.
+- for production, *clientid* = YmljYXBwOmJpY3NlY3JldGFwcA==
+- for sandbox, *clientid* = yyy
 
 ### BODY =
 ```
