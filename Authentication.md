@@ -11,7 +11,7 @@ To authenticate, call the /oauth/token passing **clientid**, **username**, **pas
 ### HEADERS =
 ```
 Content-Type = application/x-www-form-urlencoded
-Authorization = Basic **<clientid>**
+Authorization = Basic <clientid>
 ```
 Note : there is a blank space between "Basic" and the **clientid**
 
@@ -23,8 +23,8 @@ You will use the following value for **clientid** in your tests and in your app 
 ### BODY =
 ```
 grant_type = password
-username = **<your_username>**
-password = **<your_password>**
+username = <your_username>
+password = <your_password>
 ```
 
 ### RESPONSE = JSON
