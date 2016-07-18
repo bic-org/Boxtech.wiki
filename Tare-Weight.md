@@ -20,14 +20,14 @@ Generally speaking, the container number format is AAAU9999999 :
 ```
 Authorization : Bearer <accessToken>
 ```
-Note : there is a blank space between "Bearer" and the \<accessToken\>
+Note : there is a blank space between "Bearer" and the **accessToken**
 
 
 ### RESPONSE =
 Tare weight is retruned as a decimal value, in kg or lbs depending on endpoint called.
 The decimal separator is a '.' 
 ```
-<tare weight>
+<tare_weight>
 ```
 For example :
 ```
