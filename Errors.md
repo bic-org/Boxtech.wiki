@@ -40,3 +40,13 @@ Terms and conditions of the TCD have not been accepted, or have changed and need
 Using the same <username\> and <password\> as those passed to the authentication service, log in manually into the TCD application (make sure you use the correct environment : sandbox or production) and accept the new terms and conditions.
 
 
+## Alerts prevent you to access details
+```
+{
+  "body": "An alert or warning prevents you from querying this container",
+  "code": 417,
+  "name": "alert"
+}
+```
+This container has been declared as sold or scrapped by his owner and should no longer be used for further operation.
+
