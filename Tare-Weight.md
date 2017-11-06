@@ -4,10 +4,10 @@ These 2 services are passed a container number and return the container tare wei
 
 ### OPERATION = GET
 ### ENDPOINT
-- production endpoint = http://app.bic-boxtech.org/api/tare_kg/<container_number
-- production endpoint = http://app.bic-boxtech.org/api/tare_lbs/<container_number
-- sandbox endpoint = http://test-bic-container.herokuapp.com/api/tare_kg/<container_number
-- sandbox endpoint = http://test-bic-container.herokuapp.com/api/tare_lbs/<container_number
+- production endpoint = http://app.bic-boxtech.org/api/v2.0/container/<container_number>/tare_kg
+- production endpoint = http://app.bic-boxtech.org/api/v2.0/container/<container_number>/tare_lbs/
+- sandbox endpoint = http://test-bic-container.herokuapp.com/api/v2.0/container/<container_number>/tare_kg
+- sandbox endpoint = http://test-bic-container.herokuapp.com/api/v2.0/container/<container_number>/tare_lbs
 
 ### \<Container_number\>
 
@@ -33,8 +33,13 @@ For example :
 ```
 1234.56
 ```
-If there is no container with this container number in the TCD, the returned value is empty; for example :
+If there is no container with this container number in the TCD, the returned value is an error string for example :
 ```
- 
+ {
+    "error": "Sorry, there is no record for this container in BoxTech."
+}
 ```
-
+If there is an alert preventing you from accessing the container details, the returned value is an error string s well as a status 417. for example :
+```
+An alert or warning prevents you from querying this container
+```
