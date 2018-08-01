@@ -5,8 +5,8 @@ To authenticate, call the /oauth/token passing **clientid**, **username**, **pas
 
 ### OPERATION = GET
 ### ENDPOINT
-- production endpoint = http://app.bic-boxtech.org/oauth/token
-- sandbox endpoint = http://test-bic-container.herokuapp.com/oauth/token
+- production endpoint = https://app.bic-boxtech.org/oauth/token
+- sandbox endpoint = https://test-bic-container.herokuapp.com/oauth/token
 
 ### HEADERS =
 ```
