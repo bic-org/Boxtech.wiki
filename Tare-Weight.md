@@ -4,10 +4,10 @@ These 2 services are passed a container number and return the container tare wei
 
 ### OPERATION = GET
 ### ENDPOINT
-- production endpoint = http://app.bic-boxtech.org/api/v2.0/container/<container_number>/tare_kg
-- production endpoint = http://app.bic-boxtech.org/api/v2.0/container/<container_number>/tare_lbs/
-- sandbox endpoint = http://test-bic-container.herokuapp.com/api/v2.0/container/<container_number>/tare_kg
-- sandbox endpoint = http://test-bic-container.herokuapp.com/api/v2.0/container/<container_number>/tare_lbs
+- production endpoint = https://app.bic-boxtech.org/api/v2.0/container/<container_number>/tare_kg
+- production endpoint = https://app.bic-boxtech.org/api/v2.0/container/<container_number>/tare_lbs/
+- sandbox endpoint = https://test-bic-container.herokuapp.com/api/v2.0/container/<container_number>/tare_kg
+- sandbox endpoint = https://test-bic-container.herokuapp.com/api/v2.0/container/<container_number>/tare_lbs
 
 ### \<Container_number\>
 
