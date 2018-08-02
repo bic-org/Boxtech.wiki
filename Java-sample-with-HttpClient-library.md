@@ -1,6 +1,7 @@
 courtesy of [Thorsten Brügge](https://github.com/tkX85)
 
-`private async void GetBicDataAsync()
+```
+private async void GetBicDataAsync()
         {
             //  HttpClient to get the token
             HttpClient bicAothClient;
@@ -42,4 +43,5 @@ courtesy of [Thorsten Brügge](https://github.com/tkX85)
             var containerDataString = await bicData.Content.ReadAsStringAsync();
 
             //  Do what you need with this content
-        }`
+        }
+```
